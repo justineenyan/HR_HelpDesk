@@ -1,0 +1,14 @@
+{
+  "name": "hr-helpdesk-slack-bot",
+  "version": "1.0.0",
+  "description": "A small Slack app that turns HR systems questions into tracked tickets with status updates.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^3.22.0",
+    "dotenv": "^16.4.5"
+  }
+}
