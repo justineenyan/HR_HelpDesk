@@ -69,7 +69,7 @@ function ticketBlocks(ticket) {
   return blocks;
 }
 
-// ---- 1) /hr-help opens a request form ----
+// /hr-help opens a request form 
 app.command('/hr-help', async ({ ack, body, client, respond }) => {
   const ackPromise = ack();
   try {
@@ -136,7 +136,7 @@ app.command('/hr-help', async ({ ack, body, client, respond }) => {
   }
 });
 
-// ---- 2) Form submitted: save the ticket and post it to the HR channel ----
+// Form submitted: save the ticket and post it to the HR channel
 app.view('hr_help_modal', async ({ ack, body, view, client }) => {
   await ack();
   const v = view.state.values;
@@ -169,7 +169,7 @@ app.view('hr_help_modal', async ({ ack, body, view, client }) => {
   });
 });
 
-// ---- 3) "Mark resolved" button: update the ticket and tell the requester ----
+// "Mark resolved" button: update the ticket and tell the requester 
 app.action('resolve_ticket', async ({ ack, body, action, client }) => {
   await ack();
   const tickets = loadTickets();
@@ -194,7 +194,7 @@ app.action('resolve_ticket', async ({ ack, body, action, client }) => {
   });
 });
 
-// ---- 4) /hr-tickets lists open tickets, with a simple summary ----
+//  /hr-tickets lists open tickets, with a simple summary 
 app.command('/hr-tickets', async ({ ack, respond }) => {
   await ack();
   const tickets = loadTickets();
